@@ -1,0 +1,10 @@
+auto_unfollow: true
+dry_run: false
+
+notifications:
+  github_issue: true
+
+whitelist: []
+
+safety:
+  max_unfollows_per_run: 20
